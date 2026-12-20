@@ -1,0 +1,87 @@
+JUDITH ET LE TESTAMENT DES MARÉES — TOUS LES PROMPTS DE PAUL
+Version du 20/12/2026 · nouveau look · prompts en anglais pour Gemini
+
+MODE D'EMPLOI
+1. Une seule conversation Gemini pour toutes les planches de Paul.
+2. Joins l'image du nouveau look (GRAPHISMES/PAUL/reference.jpg) au prompt A1,
+   puis la fiche A1 obtenue à tous les autres.
+3. Un prompt à la fois, attends chaque image.
+4. Enregistre dans GRAPHISMES/PAUL/ sous le nom indiqué.
+5. Colle toujours le BLOC COMMUN au début de chaque prompt.
+Ordre conseillé : A1 (fais-la refaire jusqu'à ce qu'elle te plaise), puis A2 à A7, puis B.
+Priorité si tu manques de temps : A1, A2, A3, A4, A6, puis B1.
+Les planches à deux (réparation, épaules, baiser) sont dans Judith_prompts.txt (B3, B5, B7) :
+joins-y les deux fiches.
+
+======================================================================
+BLOC COMMUN (à coller au début de CHAQUE prompt)
+======================================================================
+Exact same character as the attached reference image: Paul, an adult man, VERY TALL (clearly a head taller than an average woman), sturdy build. Same face: short dark brown hair, light stubble, warm cocky smile, dark eyes, light tanned skin (#E0A882). Brown felt fedora with a dark band (#6A4A2E). Worn dark brown leather jacket, open (#4A3020). Red Hawaiian shirt with yellow hibiscus flowers and green leaves (#D23A2A, #F0C850, #3E8A3A). Brown leather satchel on a strap across his chest, from his right shoulder to his left hip. Two brown leather belts with silver buckles, a leather holster on his right hip, a coiled brown bullwhip hanging at his left hip. Khaki trousers (#B8A47E). Brown leather lace-up boots (#6A4228).
+Style: detailed crisp pixel art, early 1990s point-and-click adventure game (Monkey Island 2 style), about 16 to 24 colors, dark outlines (#1A0E08), warm light from the left, soft 2 to 3 tone shading, hard visible pixel edges.
+Background: uniform solid magenta #FF00FF. No floor shadow, no scenery, no text, no numbers, no grid, no border, no blur, no watermark. Full body visible including hat and boots. Same character scale in every frame, feet on a common baseline, evenly spaced with wide magenta gaps. Wide landscape image (1536x1024 or wider).
+
+======================================================================
+A. PLANCHES DE BASE
+======================================================================
+
+--- A1 · fiche.png (3 images) ---
+[BLOC COMMUN]
+Create his reference sheet: exactly THREE full body views in ONE row, empty hands: strict right-facing side profile, front view, back view. In the back view we see the back of the leather jacket, the fedora, the satchel strap and the coiled whip at his left hip (viewer left).
+
+--- A2 · marche.png (6 images) ---
+[BLOC COMMUN]
+EXACTLY SIX walk cycle frames in ONE row, all strict right-facing side profile. Long confident slightly swaggering stride, arms swinging opposite to legs, open jacket and satchel moving slightly, whip stays coiled. Phases: right foot contact, passing on right foot, left leg swing, left foot contact, passing on left foot, right leg swing returning to frame 1. Seamless loop, head at nearly constant height, hat never changes size.
+
+--- A3 · immobile-parler.png (4 images) ---
+[BLOC COMMUN]
+FOUR right-facing side profile poses in ONE row: 1-2 idle breathing, thumbs hooked in his belt, shoulders very slightly higher on frame 2; 3 talking, mouth open, open palm gesture, cocky smile; 4 talking, mouth open, touching the brim of his hat. Body and boots stay exactly in place, only mouth, shoulders and arms change.
+
+--- A4 · marche-face.png (6 images) ---
+[BLOC COMMUN]
+EXACTLY SIX walk cycle frames in ONE row, strict FRONT view, walking toward the viewer, no head turn, no scale change. Legs alternate, arms swing, jacket opens slightly. Holster on viewer left, whip on viewer right. Seamless loop.
+
+--- A5 · face.png (3 images) ---
+[BLOC COMMUN]
+THREE front view poses in ONE row: 1 idle, hand on hip as in the reference, half smile; 2 talking, mouth open, open palm; 3 embarrassed, mouth open but searching for words, one hand rubbing the back of his neck.
+
+--- A6 · marche-dos.png (6 images) ---
+[BLOC COMMUN]
+EXACTLY SIX walk cycle frames in ONE row, strict BACK view walking away, face never visible. Fedora, back of the leather jacket, satchel strap and coiled whip visible. Seamless loop.
+
+--- A7 · prendre-utiliser.png (4 images) ---
+[BLOC COMMUN]
+FOUR right-facing side profile poses in ONE row, feet not moving: 1 bending forward with knees bent, arm reaching to the ground; 2 half straightening, bringing the hand back; 3 arm extended forward at waist height; 4 hand pushing or turning something, concentrated look. EMPTY HANDS, no object drawn.
+
+======================================================================
+B. PLANCHES DES ACTES
+======================================================================
+
+--- B1 · moto.png (actes 1-2, la course) ---
+[BLOC COMMUN]
+Paul riding his old rattling motorcycle, a battered 1960s brown and rust-red scrambler with a loud dented exhaust, round headlight. Right-facing side profile, hat kept on. FOUR frames in ONE row: 1 seated idle, feet on the ground; 2 riding, leaning forward, jacket flapping; 3 riding fast, a small puff of grey smoke from the exhaust; 4 standing beside the bike, proud, hand on the seat. Same motorcycle size and design in every frame.
+
+--- B2 · lanterne.png (acte 2, sous la pluie) ---
+[BLOC COMMUN]
+THREE right-facing side profile poses in ONE row: 1 holding a lit oil lantern up at shoulder height, arm extended; 2 lantern held lower, leaning forward attentively; 3 handing a wrench forward with the other hand, lantern still held. Same lantern size in every frame.
+
+--- B3 · courte-echelle.png (acte 4, avant de porter Judith) ---
+[BLOC COMMUN]
+THREE right-facing side profile poses in ONE row: 1 crouching, hands joined in front as a step to help someone climb; 2 kneeling on one knee, patting his shoulder, inviting; 3 standing straight, both hands raised as if holding someone's shins on his shoulders (nobody drawn).
+
+--- B4 · reactions.png (actes 3-4 et fin) ---
+[BLOC COMMUN]
+FOUR right-facing side profile poses in ONE row: 1 surprised, eyebrows up, hand on hat; 2 ashamed, looking down, hat held against his chest; 3 speechless, mouth open, no words coming; 4 happy, wide smile, tipping his hat.
+
+======================================================================
+C. SI GEMINI DÉRIVE (phrases à renvoyer)
+======================================================================
+- Keep Paul exactly as the reference sheet: same face, stubble, fedora, leather jacket, red Hawaiian shirt with yellow flowers, satchel, holster, coiled whip, khaki trousers. Redo the sheet.
+- Paul must be very tall and sturdy, same proportions as the reference.
+- Keep the shirt red with yellow hibiscus flowers and green leaves, not plain.
+- The whip stays coiled at his left hip; the holster stays on his right hip.
+- Replace the background with a uniform solid magenta #FF00FF, no gradient.
+- Align the feet of all frames on the same baseline, same size, evenly spaced.
+- Remove the floor shadow and any scenery: solid magenta #FF00FF only.
+- I need exactly [N] frames in one row, no more, no less.
+- Keep everything but redraw only frame [n]: [pose].
+- Stay in crisp pixel art with visible pixels, no blur, no smooth gradient.
