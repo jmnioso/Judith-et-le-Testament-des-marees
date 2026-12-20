@@ -1,0 +1,98 @@
+JUDITH ET LE TESTAMENT DES MARÉES — TOUS LES PROMPTS DE JUDITH
+Version 2 du 20/12/2026 · nouveau look (cheveux blonds, chemise à jabot, pantalon bleu-vert) · prompts en anglais pour Gemini
+
+MODE D'EMPLOI
+1. Une seule conversation Gemini pour toutes les planches de Judith.
+2. Joins l'image du nouveau look (GRAPHISMES/JUDITH/reference.jpg) au prompt A1, puis la fiche A1 obtenue à tous les autres.
+3. Un prompt à la fois, attends chaque image.
+4. Enregistre dans GRAPHISMES/JUDITH/ sous le nom indiqué.
+5. Colle toujours le BLOC COMMUN au début de chaque prompt.
+
+Ordre conseillé : A1 d'abord (fais-la refaire jusqu'à ce qu'elle te plaise), puis A2 à A7, puis B.
+Priorité si tu manques de temps : A1, A2, A3, A7, puis B1, B4, B6.
+
+======================================================================
+BLOC COMMUN (à coller au début de CHAQUE prompt)
+======================================================================
+Exact same character as the attached reference image: Judith, an adult adventurer woman, average height, slim but sturdy. Same face: soft smile, blue eyes, light skin with warm cheeks (#E8B898). Long wavy golden blond hair worn loose, shoulder to mid-back length (#D8B060). Small gold earrings. Cream white blouse (#EDE4CC) with a ruffled open V collar and full puffy sleeves gathered at the wrists. Short brown leather vest with gold buttons (#6A4022). Two brown leather belts: an upper belt at the waist with a large gold buckle, and a lower belt slung diagonally on the hips with a gold buckle and a small leather pouch on her LEFT hip. Dark teal trousers (#1F4A52). Tall brown leather boots with wide folded cuffs (#7A4E2A).
+Style: detailed crisp pixel art, early 1990s point-and-click adventure game (Monkey Island 2 style), about 16 to 24 colors, dark outlines (#1A0E08), warm light from the left, soft 2 to 3 tone shading, hard visible pixel edges.
+Background: uniform solid magenta #FF00FF. No floor shadow, no scenery, no text, no numbers, no grid, no border, no blur, no watermark. Full body visible including boots. Same character scale in every frame, feet on a common baseline, evenly spaced with wide magenta gaps. Wide landscape image (1536x1024 or wider).
+
+======================================================================
+A. PLANCHES DE BASE
+======================================================================
+
+--- A1 · fiche.png (3 images) ---
+[BLOC COMMUN]
+Create her reference sheet: exactly THREE full body views in ONE row, empty hands: strict right-facing side profile, front view, back view. In the back view we see her long wavy blond hair, the back of the leather vest and the folds of the puffy sleeves. The hip pouch is on her left hip (viewer right in front view, viewer left in back view).
+
+--- A2 · marche.png (6 images) ---
+[BLOC COMMUN]
+EXACTLY SIX walk cycle frames in ONE row, all strict right-facing side profile. Confident energetic adventurer stride, arms swinging opposite to legs, blond hair and puffy sleeves following the motion slightly. Phases: right foot contact, passing on right foot, left leg swing, left foot contact, passing on left foot, right leg swing returning to frame 1. Seamless loop, head at nearly constant height.
+
+--- A3 · immobile-parler.png (4 images) ---
+[BLOC COMMUN]
+FOUR right-facing side profile poses in ONE row: 1-2 idle breathing, arms relaxed, shoulders very slightly higher on frame 2; 3 talking, mouth open, open palm gesture; 4 talking, mouth open, index finger raised. Body and boots stay exactly in place, only mouth, shoulders and arms change.
+
+--- A4 · marche-face.png (6 images) ---
+[BLOC COMMUN]
+EXACTLY SIX walk cycle frames in ONE row, strict FRONT view, walking toward the viewer, no head turn, no scale change. Legs alternate, arms swing, blond hair moves slightly. Seamless loop.
+
+--- A5 · face.png (3 images) ---
+[BLOC COMMUN]
+THREE front view poses in ONE row: 1 idle, arms relaxed, small smile; 2 talking, mouth open, open palm; 3 talking, mouth open, hand on hip.
+
+--- A6 · marche-dos.png (6 images) ---
+[BLOC COMMUN]
+EXACTLY SIX walk cycle frames in ONE row, strict BACK view walking away, face never visible. Long wavy blond hair down the back, leather vest back, boot cuffs and the hip pouch visible. Seamless loop.
+
+--- A7 · prendre-utiliser.png (4 images) ---
+[BLOC COMMUN]
+FOUR right-facing side profile poses in ONE row, feet not moving: 1 bending forward with knees bent, arm reaching to the ground; 2 half straightening, bringing the hand back; 3 arm extended forward at waist height; 4 hand pushing or turning something, concentrated look. EMPTY HANDS, no object drawn.
+
+======================================================================
+B. PLANCHES DES ACTES
+======================================================================
+
+--- B1 · moto.png (Kassandra, actes 1-2) ---
+[BLOC COMMUN]
+Judith riding her old vintage motorcycle "Kassandra", a 1970s-style café racer, dark green and cream with chrome details, round headlight. Right-facing side profile. FOUR frames in ONE row: 1 seated idle, hands on handlebars, feet on the ground; 2 riding, leaning forward, hair flowing back; 3 riding fast, more leaning, hair streaming; 4 the motorcycle stalled, Judith standing beside it, annoyed hand on hip. Same motorcycle size and design in every frame. No helmet worn (helmet may hang on the handlebar).
+
+--- B2 · kassandra.png (garage, gros plan) ---
+[BLOC COMMUN]
+ONE image: Judith standing next to Kassandra, her vintage dark green and cream café racer motorcycle, right-facing side view, one hand resting on the seat, proud smile. The canvas tarp half pulled off the bike, held in her other hand.
+
+--- B3 · reparation_a_deux.png (acte 2, avec Paul) ---
+Attach also Paul's reference sheet.
+[BLOC COMMUN]
+Judith and Paul repairing the stalled motorcycle together in the rain, right-facing side view. Judith crouched at the engine holding a wrench; Paul, much taller (Indiana Jones-style fedora, leather jacket), standing behind holding a lantern. They share ONE raincoat over their shoulders. FOUR frames in ONE row: 1 Judith working, Paul holding the light; 2 Judith pointing at the engine, explaining; 3 Paul handing her the wrench; 4 both laughing. Same scale and positions in every frame.
+
+--- B4 · longue_vue.png (actes 2 et 4) ---
+[BLOC COMMUN]
+Judith using a brass telescope (spyglass), right-facing side profile. FOUR frames in ONE row: 1 holding the extended spyglass to her right eye, looking far right; 2 lowering the spyglass, looking at it; 3 spyglass down at her side, free hand pointing forward to the horizon; 4 spyglass raised again, slightly tilted upward. Same spyglass size and brass color in every frame.
+
+--- B5 · epaules_paul.png (acte 4, sur les épaules de Paul) ---
+Attach also Paul's reference sheet.
+[BLOC COMMUN]
+Judith sitting on Paul's shoulders, right-facing side view. Paul is very tall (fedora, leather jacket, khaki trousers), he holds her shins. FOUR frames in ONE row: 1 Paul crouching, Judith climbing on; 2 Paul standing up, Judith balanced, arms out; 3 Judith reaching up high with one arm toward an invisible niche; 4 Judith holding an old leather-bound logbook triumphantly. Keep both characters' colors exactly as their references, no color shift on skin or clothes. Same scale in every frame.
+
+--- B6 · assise.png (épilogue, assise près du feu) ---
+[BLOC COMMUN]
+Judith sitting on a low invisible stone wall, right-facing side view, knees bent, boots on the ground. THREE frames in ONE row: 1 sitting calmly, hands on knees, looking ahead; 2 sitting, head turned slightly toward the right, gentle emotional smile; 3 sitting, laughing softly, one hand over her mouth. Warm firelight from the right on her face. No wall, no fire drawn: only the character.
+
+--- B7 · cu_baiser (gros plan, acte 4) ---
+Attach also Paul's reference sheet.
+Pixel art illustration, early 1990s point-and-click adventure style (Monkey Island 2), 16 to 24 colors, dark outlines. Close-up scene at sunrise on a small fishing harbor quay: Judith (long wavy golden blond hair, cream ruffled blouse, brown leather vest, teal trousers) and Paul (tall, fedora, leather jacket) share a tender kiss, Judith on tiptoe. Behind them, two parked motorcycles, a three-masted ship and the sun rising over the sea in orange and pink. Wide landscape 1536x864, full scene, no text.
+
+======================================================================
+C. SI GEMINI DÉRIVE (phrases à renvoyer)
+======================================================================
+- Keep the white ruffled blouse with puffy sleeves, the brown leather vest, the two belts and the teal trousers. No shorts, no fringes.
+- Keep Judith exactly as the reference sheet: same face, same long loose wavy blond hair, same colors, same outfit. Redo the sheet.
+- Her hair is long, wavy, loose and golden blond, not tied, not brown. Redo the sheet.
+- Replace the background with a uniform solid magenta #FF00FF, no gradient.
+- Align the feet of all frames on the same baseline, same size, evenly spaced.
+- Remove the floor shadow and any scenery: solid magenta #FF00FF only.
+- I need exactly [N] frames in one row, no more, no less.
+- Keep everything but redraw only frame [n]: [pose].
+- Stay in crisp pixel art with visible pixels, no blur, no smooth gradient.
