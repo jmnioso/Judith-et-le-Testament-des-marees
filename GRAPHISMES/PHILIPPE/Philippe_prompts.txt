@@ -1,0 +1,73 @@
+JUDITH ET LE TESTAMENT DES MARÉES — TOUS LES PROMPTS DU CAPITAINE PHILIPPE ZEN
+Version du 20/12/2026 · nouveau look · prompts en anglais pour Gemini
+
+MODE D'EMPLOI
+1. Une seule conversation Gemini pour toutes les planches de Philippe.
+2. Ta fiche (profil, face, dos) sert de référence : joins GRAPHISMES/PHILIPPE/fiche.jpg à CHAQUE prompt.
+3. Un prompt à la fois, attends chaque image.
+4. Enregistre dans GRAPHISMES/PHILIPPE/ sous le nom indiqué.
+5. Colle toujours le BLOC COMMUN au début de chaque prompt.
+Priorité : A1, A2, A3, B1 (utilisés partout), puis le reste.
+Ce que le jeu utilise aujourd'hui : marche, immobile, parler, face, dos, plisser les yeux (très myope),
+lire de près, pièce, porte-bonheur, compter sur ses doigts, récit de la tempête.
+Nouveauté : Philippe est un grand spécialiste du rhum (planche B4).
+
+======================================================================
+BLOC COMMUN (à coller au début de CHAQUE prompt)
+======================================================================
+Exact same character as the attached reference sheet: Captain Philippe ZEN, an old sea captain in his sixties, average height, stocky with a round belly. Same face: kind weathered face, wrinkles, warm smile, short grey hair and short grey beard and moustache. Black-brown tricorn hat with a worn gold trim. Long dark purple-navy captain's coat (#2E2440), worn and stained, with gold trim, gold buttons and wide turned-back cuffs. Navy and cream striped sailor shirt (marinière) (#E8E0C8 / #22304E). Dark red sash (#6A1E2A) around the waist with a hanging end, brown leather belt with brass buckle. Dark navy trousers. Tall brown leather boots with folded cuffs (#6A4228).
+Style: detailed crisp pixel art, early 1990s point-and-click adventure game (Monkey Island 2 style), about 16 to 24 colors, dark outlines (#1A0E08), warm light from the left, soft 2 to 3 tone shading, hard visible pixel edges.
+Background: uniform solid magenta #FF00FF. No floor shadow, no scenery, no text, no numbers, no grid, no border, no blur, no watermark. Full body visible including hat and boots. Same character scale in every frame, feet on a common baseline, evenly spaced with wide magenta gaps. Wide landscape image (1536x1024 or wider).
+
+======================================================================
+A. PLANCHES DE BASE
+======================================================================
+
+--- A1 · marche.png (6 images) ---
+[BLOC COMMUN]
+EXACTLY SIX walk cycle frames in ONE row, all strict right-facing side profile. Old sailor's rolling gait, slightly swaying from side to side as on a ship deck, arms swinging opposite to legs, coat tails and sash moving. Phases: right foot contact, passing on right foot, left leg swing, left foot contact, passing on left foot, right leg swing returning to frame 1. Seamless loop, head at nearly constant height, hat never changes size.
+
+--- A2 · immobile-parler.png (4 images) ---
+[BLOC COMMUN]
+FOUR right-facing side profile poses in ONE row: 1 idle, hands behind his back, belly forward; 2 idle, one hand resting on his belly; 3 talking, mouth open, open palm gesture, cheerful; 4 talking, mouth open, index finger raised like telling an old sea story. Body and boots stay exactly in place, only mouth and arms change.
+
+--- A3 · face-dos.png (3 + 6 images, deux lignes) ---
+[BLOC COMMUN]
+TWO rows. Top row: THREE front view poses: 1 idle, arms relaxed, warm smile; 2 talking, mouth open, open palm; 3 laughing, hand on belly. Bottom row: EXACTLY SIX back view walk cycle frames walking away, face never visible, tricorn hat, back of the coat with its split tails, boots. Same scale in both rows.
+
+======================================================================
+B. PLANCHES DES ACTES
+======================================================================
+
+--- B1 · myope.png (il est très myope, actes 2 et 3) ---
+[BLOC COMMUN]
+FOUR right-facing side profile poses in ONE row: 1 squinting hard, leaning forward, face pushed toward something invisible in front of him; 2 holding a small brass key or paper very close to his nose to read it; 3 squinting at a coin held between two fingers; 4 rubbing his eyes, then blinking, puzzled. Feet do not move. Same small props size.
+
+--- B2 · gestes.png (cabine et quai) ---
+[BLOC COMMUN]
+FOUR right-facing side profile poses in ONE row: 1 kissing a small lucky charm (a tiny silver anchor on a cord); 2 counting on his fingers, thoughtful; 3 hand shading his eyes, looking far out to sea; 4 arms crossed, critical look, as if judging a badly tied knot.
+
+--- B3 · tempete.png (il raconte la nuit du brouillard) ---
+[BLOC COMMUN]
+THREE right-facing side profile poses in ONE row, telling a dramatic story: 1 both arms raised wide, eyes wide, describing a huge storm; 2 leaning forward, hand cupped to his ear, listening for a bell in the fog; 3 one arm stretched forward, pointing ahead, as if guiding a ship. Coat tails and sash flying slightly.
+
+--- B4 · rhum.png (grand spécialiste du rhum) ---
+[BLOC COMMUN]
+FOUR right-facing side profile poses in ONE row with an old dark glass rum bottle and a small pewter cup: 1 holding the bottle up to the light, squinting at it like an expert; 2 sniffing the cup with eyes closed, delighted; 3 tasting, one finger raised, about to give his verdict; 4 offering the cup forward with a generous smile. Same bottle and cup size in every frame.
+
+--- B5 · barre.png (acte 4, il barre L'Alouette de nuit) ---
+[BLOC COMMUN]
+FOUR right-facing side profile poses in ONE row, standing behind an invisible ship's wheel, both hands holding its spokes at chest height (no wheel drawn): 1 steady, focused; 2 turning to his left, leaning; 3 turning to his right, leaning; 4 one hand off the wheel, cupped to his ear, listening to directions. Feet planted wide apart.
+
+======================================================================
+C. SI GEMINI DÉRIVE (phrases à renvoyer)
+======================================================================
+- Keep Captain Philippe exactly as the reference sheet: same face, grey beard, tricorn hat, purple-navy coat with gold trim, striped sailor shirt, red sash, belt, navy trousers, cuffed boots. Redo the sheet.
+- Keep his round belly and stocky build, same proportions as the reference.
+- No eye patch, no peg leg, no hook, no parrot, no sword.
+- Replace the background with a uniform solid magenta #FF00FF, no gradient.
+- Align the feet of all frames on the same baseline, same size, evenly spaced.
+- Remove the floor shadow and any scenery: solid magenta #FF00FF only.
+- I need exactly [N] frames in one row, no more, no less.
+- Keep everything but redraw only frame [n]: [pose].
+- Stay in crisp pixel art with visible pixels, no blur, no smooth gradient.
