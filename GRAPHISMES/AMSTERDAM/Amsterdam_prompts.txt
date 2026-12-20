@@ -1,0 +1,103 @@
+JUDITH ET LE TESTAMENT DES MARÉES — PROMPTS AMSTERDAM (Arthur et Violette)
+Version du 20/12/2026 · prompts en anglais pour Gemini
+
+MODE D'EMPLOI
+1. Décor d'abord (D1), puis les planches.
+2. Joins à chaque planche l'image de référence du personnage (Arthur : GRAPHISMES/ARTHUR/reference.jpg ;
+   Violette : GRAPHISMES/VIOLETTE/reference.jpg). Pour la bagarre (A3), joins les deux.
+3. Enregistre dans GRAPHISMES/AMSTERDAM/ sous le nom indiqué.
+Ordre conseillé : D1, A1, V1, A3, V2, puis A2 / V3 (marches, optionnelles).
+Judith (flashback « l'an dernier ») réutilise ses sprites actuels : rien à faire pour elle.
+
+======================================================================
+D1 · DÉCOR « QUAI D'AMSTERDAM » (amsterdam.png)
+======================================================================
+Pixel art background for an early 1990s point-and-click adventure game (Monkey Island 2 style), detailed, about 32 colors, crisp visible pixels, no blur. Very wide format, exactly 20:9 (for example 1920x864).
+Scene: a typical Amsterdam canal street in late afternoon. Foreground (bottom third, walkable): a wide cobblestone quay along the canal, flat and EMPTY in the centre for characters, a low iron railing on the canal side, a pile of parked bicycles leaning against a lamp post on the left, a wooden terrace table with two chairs and a beer glass in front of a café on the right.
+Middle: on the right, the front of an old "brown café" (bruin café): dark wood façade, warm yellow lit windows, a hanging sign with no readable text, a few flower boxes. Along the canal, narrow tall Dutch canal houses with stepped and bell gables, in brick red, brown, dark green and cream, slightly leaning.
+Background: the canal with a moored houseboat and a small arched brick bridge, trees with autumn leaves, a soft golden sky with light clouds.
+Warm, cosy light. No characters, no text, no border, no watermark.
+
+======================================================================
+BLOC COMMUN (à coller au début de chaque planche personnage)
+======================================================================
+Style: detailed crisp pixel art, early 1990s point-and-click adventure game (Monkey Island 2 style), about 16 to 24 colors, dark outlines, warm light from the left, soft 2 to 3 tone shading, hard visible pixel edges.
+Background: uniform solid magenta #FF00FF. No floor shadow, no scenery, no text, no grid, no border, no blur, no watermark. Full body visible including boots. Same character scale in every frame, feet on a common baseline, wide magenta gaps between frames. Wide landscape image (1536x1024 or wider).
+
+ARTHUR (à coller pour A1, A2, A3) :
+Exact same character as the attached reference: Arthur, an adult man, muscular former soldier and martial arts and wrestling expert. Shaved head, round thin glasses, moustache and small goatee, confident smile. Olive green sleeveless military vest with pockets and patches (no readable text), burgundy t-shirt, brown shoulder strap, black martial arts belt with red stripes tied at the waist, coiled rope and a green canteen at the belt, bandaged wrists, khaki cargo trousers, black laced combat boots.
+
+VIOLETTE (à coller pour V1, V2, V3, A3) :
+Exact same character as the attached reference: Violette, an adult woman, wrestling expert, sturdy and cheeky. Shoulder-length wavy golden blond hair with bangs, blue eyes, gold hoop earrings, thin gold necklace. Light blue cropped denim vest over a dark navy short-sleeved button dress with a small grey flower pattern, brown leather belt with gold buckle, bandaged hands, colourful bead bracelets, cream socks, dark brown laced combat boots.
+
+======================================================================
+A1 · ARTHUR — immobile-parler.png (4 + 3 images, deux lignes)
+======================================================================
+[BLOC COMMUN] [ARTHUR]
+TWO rows. Top row, FOUR right-facing side profile poses: 1 idle, arms crossed; 2 idle, cracking his knuckles; 3 talking, mouth open, open palm; 4 talking, pointing forward, smug. Bottom row, THREE front view poses: 1 idle, fists on hips; 2 talking, mouth open, one hand raised; 3 martial arts guard stance. Same scale in both rows.
+
+======================================================================
+V1 · VIOLETTE — immobile-parler.png (4 + 3 images, deux lignes)
+======================================================================
+[BLOC COMMUN] [VIOLETTE]
+TWO rows. Top row, FOUR right-facing side profile poses: 1 idle, hand on hip; 2 idle, holding a tall glass of beer; 3 talking, mouth open, beer glass raised; 4 talking, fist raised, cheeky grin. Bottom row, THREE front view poses: 1 idle, hand on hip, fist raised as in the reference; 2 talking, mouth open; 3 laughing. Same scale in both rows.
+
+======================================================================
+V2 · VIOLETTE — boire-eternuer.png (5 images)
+======================================================================
+[BLOC COMMUN] [VIOLETTE]
+FIVE right-facing side profile poses in ONE row with a tall glass of blond beer with foam (same glass size in every frame): 1 drinking a big gulp, head tilted back; 2 lowering the glass, foam moustache, satisfied; 3 about to sneeze, eyes squeezed, nose wrinkled; 4 big sneeze, head jerked forward, beer splashing a little out of the glass; 5 rubbing her nose, suspicious look over her shoulder.
+
+======================================================================
+A3 · LA BAGARRE — bagarre.png (6 images, les deux ensemble)
+======================================================================
+[BLOC COMMUN] [ARTHUR] [VIOLETTE]
+Side view, Arthur on the LEFT facing right, Violette on the RIGHT facing left, comic sibling fight (playful, no blood, no injury). EXACTLY SIX frames in ONE row, each frame showing both of them:
+1 face to face, nose to nose, arguing, both pointing at each other;
+2 Arthur in a martial arts stance, Violette crouched in a wrestling stance, both grinning;
+3 Arthur tries a judo grab on Violette's vest, she grabs his arm;
+4 Violette lifts Arthur over her shoulder in a wrestling throw, his boots in the air;
+5 Arthur on the ground on his back, glasses askew, Violette sitting on him, arms raised in victory;
+6 both standing again, arm in arm, laughing, Violette holding her beer glass again.
+Same scale in every frame, feet on a common baseline, wide magenta gaps between frames.
+
+======================================================================
+A2 / V3 · MARCHES (optionnelles, si on les fait se déplacer)
+======================================================================
+[BLOC COMMUN] [ARTHUR] ou [VIOLETTE]
+EXACTLY SIX walk cycle frames in ONE row, strict right-facing side profile (Arthur: confident military stride; Violette: bouncy, slightly swaying stride, beer glass in hand). Seamless loop, head at nearly constant height.
+
+======================================================================
+SI GEMINI DÉRIVE
+======================================================================
+- Keep the character exactly as the reference: same face, hair, glasses, clothes and colors. Redo the sheet.
+- Replace the background with a uniform solid magenta #FF00FF, no gradient, no floor.
+- Align the feet of all frames on the same baseline, same size, evenly spaced.
+- I need exactly [N] frames in one row, no more, no less.
+- Keep it a playful comic fight: no blood, no injury, no weapons.
+- Stay in crisp pixel art with visible pixels, no blur.
+- (Décor) Keep the floor in the bottom third flat and empty: no character, no text.
+
+======================================================================
+MARCHES POUR LE JEU ET LE GÉNÉRIQUE (version définitive, 20/12/2026)
+======================================================================
+Joins la référence du personnage ET sa planche immobile-parler (pour garder les mêmes proportions).
+
+--- A2 · ARTHUR — marche.png (6 images) ---
+[BLOC COMMUN] [ARTHUR]
+EXACTLY SIX walk cycle frames in ONE row, STRICT right-facing side profile (not three-quarter view), empty hands, no flashlight. Confident military stride, back straight, shoulders broad, arms swinging opposite to legs, the black belt ends and the canteen swinging slightly. Phases: right foot contact, passing on right foot, left leg swing, left foot contact, passing on left foot, right leg swing returning to frame 1. Seamless loop, head at nearly constant height.
+
+--- A4 · ARTHUR — marche-face-dos.png (6 + 6 images, deux lignes) ---
+[BLOC COMMUN] [ARTHUR]
+TWO rows. Top row: EXACTLY SIX walk cycle frames in strict FRONT view, walking toward the viewer, empty hands. Bottom row: EXACTLY SIX walk cycle frames in strict BACK view, walking away, shaved head and the back of the olive vest visible. Seamless loops, same scale in both rows.
+
+--- V3 · VIOLETTE — marche.png (6 images) ---
+[BLOC COMMUN] [VIOLETTE]
+EXACTLY SIX walk cycle frames in ONE row, STRICT right-facing side profile (not three-quarter view), empty hands, no glass. Bouncy, cheeky stride, slightly swaying, the skirt of the dress and her hair moving with each step, arms swinging opposite to legs. Same six phases as a standard walk cycle. Seamless loop, head at nearly constant height.
+
+--- V4 · VIOLETTE — marche-face-dos.png (6 + 6 images, deux lignes) ---
+[BLOC COMMUN] [VIOLETTE]
+TWO rows. Top row: EXACTLY SIX walk cycle frames in strict FRONT view, walking toward the viewer, empty hands. Bottom row: EXACTLY SIX walk cycle frames in strict BACK view, walking away, blond hair and the back of the denim vest visible. Seamless loops, same scale in both rows.
+
+Si le verre de bière est transparent et laisse voir le magenta (planche V2) :
+- Make the beer glass fully opaque: golden beer and white foam, no magenta visible through the glass.
