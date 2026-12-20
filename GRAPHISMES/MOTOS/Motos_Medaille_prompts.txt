@@ -1,0 +1,54 @@
+JUDITH ET LE TESTAMENT DES MARÉES — PROMPTS MOTOS GARÉES ET MÉDAILLE
+Version du 20/12/2026 · prompts en anglais pour Gemini
+
+MODE D'EMPLOI
+- Pour M1 et M2, joins l'image GRAPHISMES/JUDITH/kassandra.jpg (Judith près de sa moto) comme référence de la moto.
+- Pour M3, joins GRAPHISMES/PAUL/moto.jpg (Paul sur sa moto) comme référence.
+- Enregistre dans GRAPHISMES/MOTOS/ et GRAPHISMES/OBJETS/.
+Ces images remplacent l'ancienne Kassandra rouge foncé dans le garage, sur la route, au port et dans l'impasse.
+
+======================================================================
+BLOC COMMUN
+======================================================================
+Style: detailed crisp pixel art, early 1990s point-and-click adventure game (Monkey Island 2 style), about 16 to 24 colors, dark outlines, warm light from the left, soft 2 to 3 tone shading, hard visible pixel edges.
+Background: uniform solid magenta #FF00FF. No floor shadow, no scenery, no rider, no person, no text, no border, no blur, no watermark. Wide landscape image (1536x1024 or wider).
+
+======================================================================
+M1 · KASSANDRA GARÉE (kassandra_garee.png, 2 images)
+======================================================================
+[BLOC COMMUN]
+Exact same motorcycle as in the attached reference: "Kassandra", a vintage 1970s café racer, dark green tank and fenders with cream panels and stripes, chrome engine, exhaust and spoked wheels, round headlight, brown leather seat. Nobody on it.
+TWO images in ONE row, same scale, wheels on a common baseline, wide magenta gap:
+1 strict side view, facing RIGHT, parked on its side stand, slightly leaning;
+2 same, facing LEFT.
+The motorcycle fills about two thirds of each half of the image.
+
+======================================================================
+M2 · KASSANDRA SOUS SA BÂCHE (kassandra_bachee.png, 1 image)
+======================================================================
+[BLOC COMMUN]
+The same motorcycle "Kassandra", strict side view facing RIGHT, parked on its side stand, covered by an old dusty grey-beige canvas tarp tied loosely with a rope. Only the bottom of the wheels, the chrome exhaust tip and a corner of the dark green front fender show under the tarp. Same scale as M1.
+
+======================================================================
+M3 · MOTO DE PAUL GARÉE (moto_paul_garee.png, 2 images)
+======================================================================
+[BLOC COMMUN]
+Exact same motorcycle as Paul's in the attached reference: a battered 1960s scrambler, rust red and brown, dented loud exhaust, round headlight, worn black seat. Nobody on it.
+TWO images in ONE row, same scale, wheels on a common baseline: 1 strict side view facing RIGHT, parked on its side stand; 2 same, facing LEFT.
+
+======================================================================
+O1 · LA MÉDAILLE DE JEAN-MARC (medaille.png, 2 images)
+======================================================================
+[BLOC COMMUN, sans la phrase sur les motos]
+An old tarnished second-place race medal. TWO images in ONE row:
+1 small in-game sprite: the medal lying flat, seen slightly from above, a round brass-gold disc with a darker worn rim, an embossed motorcycle and a big number "2" in the centre, hanging from a short faded ribbon with red and blue vertical stripes; tiny glint of light on the rim;
+2 large close-up of the same medal held up, front view, the ribbon on top, engraved text around the rim exactly: "COURSE DES FALAISES - BRUMECALE 1987", the embossed motorcycle and the "2" in the centre, scratches and patina showing its age.
+Keep the text exactly as written, in capital letters.
+
+======================================================================
+SI GEMINI DÉRIVE
+======================================================================
+- Keep the motorcycle exactly as the reference: same shape, same colors. No rider.
+- Replace the background with a uniform solid magenta #FF00FF, no floor, no shadow.
+- Fix the medal text exactly: "COURSE DES FALAISES - BRUMECALE 1987".
+- Stay in crisp pixel art with visible pixels, no blur.
