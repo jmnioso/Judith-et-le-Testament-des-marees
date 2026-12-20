@@ -1,0 +1,184 @@
+JUDITH ET LE TESTAMENT DES MARÉES
+Scénario de référence • Version 2.5 • 20 décembre 2026
+(v2.5 : Thierry est le père de Judith et le frère de Jean-Marc ; gag de « Violette ». v2.4 : nouveaux noms, Jean-Marc oncle de Judith, Thierry ancien sportif bavard, Philippe vantard et grand buveur de rhum, plus de « troisième pierre », nouvel épilogue « La médaille ».)
+(Version 2 de l'utilisateur + arbitrages du 18/12 : réplique de Philippe corrigée, déclencheur du revirement de Thierry, gag des épaules conservé, passe à repères multiples, clin d'œil de JC à l'épilogue en option.)
+
+PITCH
+
+Vingt ans après la disparition de son oncle Jean-Marc, Judith hérite d'un manoir anglais et de la moitié de L'Alouette, un trois-mâts dont elle ignorait l'existence. L'autre moitié appartient à Thierry, frère de Jean-Marc et père de Judith, ancien photographe devenu un homme d'affaires mondialement connu. Le père et la fille ne se parlent presque plus. Il veut lui racheter sa part avant même qu'elle ait vu le bateau.
+
+Pour comprendre pourquoi, Judith suit la piste d'un second testament jusqu'à Brumecale, un village isolé sur la côte. Paul, son rival depuis des années, connaît le chemin. Il travaille aussi pour Thierry. Leur course à moto n'est que le début : une photographie recadrée et le témoignage d'un ancien espion les conduisent à la Ville des Trois Marées, où Jean-Marc a perdu la vie.
+
+Point-and-click d'aventure aux énigmes d'inventaire et d'observation, avec l'humour des aventures LucasArts et le goût de l'archéologie et des lieux secrets de Tomb Raider. Quatre actes, dix écrans jouables et un écran d'épilogue. Durée à mesurer en test. Aucun passage à moto ne demande de réflexes.
+
+PERSONNAGES
+
+• Judith. Aventurière ironique et compétitive, longs cheveux blonds ondulés, chemise à jabot, gilet de cuir, pantalon bleu-vert. Fan de Lara Croft, elle conduit Kassandra, la vieille moto vert et crème de son oncle. Elle ne supporte pas qu'on décide pour elle, surtout quand il s'agit de Jean-Marc. Elle l'appelle « Tonton », ou « oncle Jean-Marc » dans les moments graves.
+• Paul. Très grand, fan d'Indiana Jones (feutre, blouson de cuir, fouet… et chemise hawaïenne), fanfaron dès qu'il craint de ne pas être à la hauteur. Mécanicien amateur aussi doué que Judith. Ils s'appréciaient avant leur brouille ; au début du jeu, leur hostilité est réelle et aucun des deux ne fait confiance à l'autre.
+• Jean-Marc. Oncle de Judith et frère aîné de Thierry, drôle, bricoleur et rêveur. Il ne l'a pas élevée, mais c'est sa préférée : « la moins blonde de la famille ». Il n'avait pas d'enfant. Mort depuis vingt ans, sans ambiguïté. Avant l'épilogue, il n'apparaît que dans des portraits, des photos ou des souvenirs ; la voix du phonographe est un enregistrement fait de son vivant. Il ne revient en personne qu'une fois, à la fin, sous la forme d'un fantôme.
+• The Rider. Majordome et ancien motard. Loyal, moqueur, un peu fou. Il sert le thé en gants blancs et sonne avant de doubler avec son chariot d'argenterie. Il entretient Kassandra depuis vingt ans.
+• Arthur et Violette. Frère et sœur de Judith. Arthur : ancien militaire, arts martiaux et lutte, crâne rasé, lunettes rondes. Violette : spécialiste de lutte, blonde, boit beaucoup de bière. Leur grande spécialité : se chamailler et se battre (Violette gagne toujours).
+• Odette de Bournazel. Cantatrice adorée de Thierry (affiche dans la chambre de Judith, souvenir de l'opéra, générique).
+• Thierry. Père de Judith et frère de Jean-Marc. Exigeant, radin sur l'argent de poche quand elle était jeune, et très tête en l'air : il mélange ses souvenirs et croit parfois avoir une autre fille, « Violette ». Ils sont fâchés et se parlent à peine. Ancien photographe d'expédition, devenu un homme d'affaires connu dans le monde entier. Ancien marathonien, il parle sans arrêt de son passé sportif et se croit encore en pleine forme ; il s'essouffle au moindre effort. Il a réellement financé la restauration de L'Alouette. Il a aussi laissé Judith dans le doute pour garder l'emplacement de la cité sous son contrôle.
+• Capitaine Philippe ZEN. Vieux capitaine bedonnant, barbe grise, tricorne, marinière. Très myope, il vient chaque jour admirer la restauration de L'Alouette, sous prétexte de critiquer les nœuds. Grand spécialiste du rhum, il en connaît un rayon et en boit beaucoup : entre deux conversations, il sort sa flasque et s'en sert une gorgée. Vantard, il ponctue tout de « Moi, de mon temps, je… ». Ancien compagnon de Jean-Marc, il connaît la côte.
+• Jean-Christophe, dit JC ou le Loup Gris. Ancien espion russe installé à Brumecale. Il tient la chambre noire du village, porte du noir de la tête aux pieds et parle des naufrages avec un enthousiasme déplacé. Jean-Marc lui a sauvé la vie.
+• Arceus. Notaire pressée, allergique aux chats. Cheveux courts en bataille, lunettes rondes, boucle d'oreille araignée, chemise bordeaux, gilet noir, bretelles et bottes. (À vérifier : conformité avec la fiche graphique déjà générée.) Pharaon choisit précisément ses documents pour s'allonger.
+• Pharaon. Le chat du manoir. Seul The Rider peut le déplacer sans négocier.
+
+PROLOGUE — UNE LETTRE SOUS LA PLUIE
+Écran 0 : la chambre de Judith, en ville. Courte cinématique jouable (une à deux minutes), sans énigme bloquante.
+
+Un appartement trop petit pour une aventurière. Des cartons à moitié faits, une pile de factures, une affiche de Lara Croft punaisée de travers, une photo de Tonton Jean-Marc avec Judith ado sur Kassandra, posée face contre la commode. Sur l'étagère, une autre photo, retournée elle aussi : Judith et Paul, couverts de cambouis, autour d'un carburateur.
+
+Le joueur peut regarder quelques objets : les factures (« Être aventurière, c'est surtout payer le loyer entre deux aventures. Papa dirait que c'est de ma faute. »), l'affiche (« Elle, au moins, son père lui a laissé un manoir avec un mode d'emploi. Le mien me laisse des messages vocaux. »), la photo de Paul (« On était amis. Avant qu'il me vole une piste. Je n'ai pas envie d'en parler. Même à moi-même. »).
+
+On frappe. Une lettre d'Arceus, notaire : la présence de Judith est requise au manoir pour la lecture du testament de son oncle Jean-Marc, « disparu en mer il y a vingt ans ». Judith relève la photo de son oncle, la regarde longtemps, puis la range dans son sac. « Je signe, je refuse, et je repars. » Elle prend son casque.
+
+En sortant, sous la pluie, elle croise une silhouette en long manteau noir qui détourne le regard. Elle ne s'y arrête pas. Le joueur, si. Fondu vers le manoir.
+
+But : poser en une minute la mort de Jean-Marc, le caractère de Judith, la brouille avec Paul et l'homme en noir, avant la lecture du testament.
+
+ACTE 1 — DEUX TESTAMENTS ET UN GARAGE
+Écrans 1 à 3 : salon, bureau secret, garage.
+
+Au manoir, Arceus lit le testament : Judith hérite de la maison et de la moitié de L'Alouette. « Monsieur Jean-Marc n'avait pas d'enfant. Il a ajouté : "À Judith, la moins blonde de la famille." » Judith : « Il m'a toujours dit ça. Je n'ai jamais su si c'était un compliment pour moi ou une insulte pour les autres. » Un courrier de Jean-Marc signale des dispositions plus récentes, laissées « au village » la veille de son dernier départ. Il ne précise ni le village ni la cachette. Arceus confie à Judith une copie du testament connu.
+
+Thierry se présente, en costume, avec un contrat déjà rempli. Retrouvailles glaciales : « Judith. » « Papa. » Il glisse d'emblée une allusion à sa forme : « Je fais toujours mes dix kilomètres avant un rendez-vous. Enfin, mes deux. » Puis : « C'est pour ton bien. Tu n'as jamais su gérer l'argent. Ta mère disait déjà… » Judith le coupe : « Tu ne m'as jamais donné assez d'argent de poche pour que j'apprenne. » Le joueur peut l'interroger sur le prix, le navire ou les raisons de son empressement. Quoi que Judith réponde, le contrat reste sur la table, carte de visite agrafée dessus.
+
+Judith reprend les énigmes du salon : le tisonnier l'aide à récupérer la carte d'anniversaire qui indique 4 h 20 ; un biscuit distrait Pharaon et libère la manivelle ; régler l'horloge sur l'heure de naissance fait pivoter la bibliothèque. Derrière la vitre, on distingue brièvement un homme en manteau noir, sous la pluie.
+
+Dans le bureau secret, Judith allume la lampe avec la gazette, remonte le phonographe et entend la voix enregistrée de son oncle : « Judith, ma grande. Si tu entends ceci, c'est que je ne suis pas revenu. Ne vends rien à Thierry avant d'avoir tout lu. Je t'ai appris à regarder partout. D'abord vers le haut, ensuite vers le bas, et enfin derrière ce qui tourne. » Les indices du plafond, du tapis et de la mappemonde ouvrent la boîte à symboles. À l'intérieur : une photo de Judith à quinze ans qui démonte un carburateur avec Jean-Marc et une note écrite de sa main : « Judith saura où je range ce qui ne doit surtout pas être mouillé. »
+
+Au garage, The Rider révèle qu'il entretient toujours la moto : « Votre oncle disait que vous étiez la seule de la famille capable de la démarrer du premier coup. » Judith soulève la bâche, récupère la burette sur le chariot et dégrippe la boîte à gants. Jean-Marc y gardait ses cigares ; cette fois, il y a laissé une boîte étanche contenant une carte de la côte, Brumecale entourée, et une clé en laiton gravée d'une alouette. Un vieux poster annonce la course des falaises de Brumecale. « Tonton a fini deuxième. Dans sa version, le premier n'était pas vraiment inscrit. »
+
+Un moteur tousse au loin. Judith : « Paul. Il refuse toujours de changer son échappement. » Ils se sont rencontrés des années plus tôt dans un garage, en réclamant le même carburateur, puis ont passé la soirée à le monter sur Kassandra. Leur brouille est venue plus tard. Judith lui avait confié une piste sur Jean-Marc. Paul est parti seul, a fait chou blanc et a eu honte de le lui dire. Judith croit encore qu'il a essayé de s'approprier la découverte.
+
+Paul admet que Thierry, le propre père de Judith, le paie pour convaincre Judith de vendre. Elle lui demande de sortir du garage. Sur le seuil, il reconnaît Brumecale sur la carte et prétend connaître un meilleur chemin. Judith parie qu'elle arrivera la première. The Rider leur tend un seul imperméable : « Pariez plutôt sur la météo. »
+
+ACTE 2 — LA COURSE JUSQU'À BRUMECALE
+Écrans 4 à 6 : route de carrière, belvédère, port.
+
+La course se joue aux embranchements, à pied lorsque Judith inspecte les panneaux. La carte et l'inscription partiellement effacée « …AUBIN », que Judith nettoie avec l'imperméable, indiquent le bon passage. Un autre chemin est un cul-de-sac comique ; le détour par le belvédère lui fait perdre la course, mais lui donne un indice. La table d'orientation montre la tour blanche à bande noire, dite tour des Veuves : le repère s'aligne avec le clocher pour marquer l'entrée de la passe. Près de la table, un mégot et des traces de trépied signalent que quelqu'un observait la côte. Si Judith ne s'arrête pas, Philippe pourra lui transmettre l'indice plus tard.
+
+Quel que soit le résultat de la course, Kassandra cale juste après l'arrivée. Paul revient au lieu de savourer son avance ou de réclamer une revanche. Judith s'attend à ce qu'il lui prenne les outils des mains. Il lui tend la clé et tient la lampe. Le joueur règle la moto ; Paul suit les instructions de Judith. Trempés sous le même imperméable, ils rient enfin de leur première soirée au garage. Ils se souviennent qu'ils aimaient passer du temps ensemble avant de se disputer.
+
+Sur le quai de Brumecale, le trois-mâts est presque prêt. Philippe ZEN trouve les nouveaux mâts magnifiques ; à la seconde où on le lui demande, il préfère critiquer un nœud. En approchant la clé de ses lunettes, il reconnaît celle du coffre du bord. Si Judith l'interroge sur l'homme en noir, Philippe lui donne son surnom, le Loup Gris, et lui indique sa boutique de photo. Le chef de chantier refuse l'accès à la passerelle sur ordre de Thierry. Judith lui montre la copie du testament : elle a le droit de monter à bord. « Mais pas de toucher au vernis. »
+
+
+
+ACTE 3 — CE QUE THIERRY A RECADRÉ
+Écrans 7 et 8 : cabine de L'Alouette, chambre noire de JC. Retour sur le quai déjà visité.
+
+Dans la cabine, Philippe ZEN rejoint Judith, envoyé par le chef pour « surveiller le vernis ». Sur le quai il avait répondu « pas ici » ; ici, il raconte : une nuit de novembre, dans un brouillard épais, Jean-Marc s'est placé à la proue et a guidé Philippe, déjà myope, à la lueur, à l'écume et au son de la cloche du village, jusqu'au port, sans que personne ne le sache. « Un jour, il faudra peut-être quelqu'un à la proue. Et toi, tu as ses yeux. » Il évoque aussi le coffre (« ce qui comptait plus que l'or ») et, trop myope pour juger la photo, renvoie Judith vers le Loup Gris.
+
+Dans la cabine, la clé en laiton ouvre le coffre d'origine. Le second testament concerne la part de Jean-Marc : si le journal de bord revient à Brumecale, cette moitié du navire revient au village ; sinon, « ma part reviendra à ma nièce Judith ». La moitié de Thierry n'a jamais appartenu au village. Dans la même cabine se trouvent une carte incomplète du littoral et un tirage publié par Thierry, légendé « La dernière expédition ». Judith remarque que le cadrage coupe le côté gauche du paysage.
+
+JC est l'homme que Judith apercevait sous la pluie. Il cherchait le courage de lui parler, puis est retourné à Brumecale. Avant le dernier départ, Thierry lui avait confié des pellicules d'une reconnaissance de la côte. JC en avait fait des doubles avant de rendre les originaux. « On garde toujours un double, camarade. » C'est de cette reconnaissance que date la photo légendée par Thierry, pas de la nuit du drame.
+
+Dans la chambre noire, Judith dégage l'affiche cachée derrière une écharpe et trouve l'ordre des bains : révélateur, bain d'arrêt, fixateur. Les bacs sont volontairement disposés autrement : fixateur à gauche, révélateur au milieu, arrêt à droite. Un essai raté ne détruit pas le négatif ; JC tend un autre papier et commente le tirage noir : « Comme mon humeur. » Sur la photo entière, la tour et le clocher sont alignés, et l'on distingue aussi les deux repères intérieurs du chenal : d'abord un rocher peint en blanc, puis une perche de fer surmontée d'un panier. Grâce au croquis du belvédère ou à l'explication de Philippe, le joueur reporte l'axe d'entrée et les deux repères sur la carte.
+
+JC avoue qu'il avait embarqué sous une fausse identité pour copier les relevés de la cité. Jean-Marc l'a tiré de la galerie quand elle a commencé à céder. JC l'a vu disparaître sous l'effondrement et n'a jamais remis les cartes à ses commanditaires. Il les conserve depuis vingt ans. Philippe confirme le sauvetage et la mort de Jean-Marc. Thierry connaissait leur récit dès le retour. En gardant la passe secrète, il a pu présenter l'expédition comme un voyage qui avait mal tourné, sans expliquer ce qui s'était passé ni abandonner son projet d'y retourner en premier.
+
+Sur le quai, Thierry arrive en courant, en survêtement rétro et bandeau éponge, le blazer plié sur le bras, très essoufflé. « Ce vieux village avec son port… ça me rappelle Compiègne. L'air vivifiant, les footings au bord de l'Oise… J'y ai couru mes plus belles courses. » Il reprend son souffle, puis ordonne à Paul de lui remettre le tirage. Paul le rend à Judith devant lui. Thierry met fin à leur arrangement (« Tu peux garder l'avance. Pas le travail. »). Plus tard, Paul avoue à Judith ce qui s'est réellement passé avec la fausse piste : « Je voulais être celui qui te ramènerait une bonne nouvelle. J'aurais dû te demander de venir. » Elle ne lui dit pas que tout est oublié. Elle lui propose de monter à bord.
+
+Thierry comptait faire découvrir le site à ses investisseurs dans la prochaine fenêtre de marée. Judith choisit de partir avant son rendez-vous. Philippe propose de mener L'Alouette jusqu'à la passe, mais il lui faudra de bons yeux à la proue. (Correction : Philippe ne dit plus que « l'autre moitié appartient au village » ; la part de Jean-Marc ne reviendra au village que si le journal est rapporté.)
+
+ACTE 4 — LA VILLE DES TROIS MARÉES
+Écrans 9 et 10 : pont de L'Alouette, salle des cartes.
+
+De nuit, en mer (mouvement du navire à rendre sensible), Judith lit les repères à la longue-vue et guide Philippe à la barre. L'alignement de la tour et du clocher marque l'entrée. À l'intérieur du chenal, deux repères figurant sur la carte complétée permettent de corriger la route et de sortir du passage. Les trois décisions de navigation suivent les indices visibles ; on peut reprendre une tentative ratée sans perdre d'objet ni recommencer l'acte.
+
+Derrière les falaises, une ancienne cité portuaire émerge à marée basse. À l'entrée de sa salle des cartes, JC s'arrête. Il se souvient du code, mais ne veut pas retourner dans la galerie. Il attend les autres, son chapeau serré entre les mains.
+
+Le journal est coincé dans une niche au-delà d'un passage inondé. Trois solutions donnent accès à la niche :
+1. Déduire le réglage des disques de bronze à partir de la table gravée : pleine lune, minuit, trois vagues.
+2. Emprunter la galerie des ouvriers en suivant les notes de Philippe : trois marches, à gauche, puis sauter la quatrième.
+3. Demander à JC le code qu'il a mémorisé lors de sa mission, et l'utiliser sur le mécanisme.
+
+Arrivée sous la niche, Judith ne peut pas atteindre le journal. Le joueur demande de l'aide à Paul. « Tu me tiens ? » « Oui. » Il la hisse sur ses épaules ; elle récupère le journal elle-même. Puis, une fois le journal en main : « Ne dis rien. » « Je n'ai rien dit. » « Tu le pensais très fort. »
+
+Sur la dernière page, écrite avant l'accident, Jean-Marc note : « JC croit que je ne l'ai pas vu copier les cartes. Il faudra qu'on parle en rentrant. Je lui ai montré la sortie de secours. S'il l'oublie, j'irai le chercher. » Judith ne découvre pas une seconde version de sa mort. Elle découvre que son oncle savait qui était JC et avait pris sa décision avant que la galerie ne cède. La note explique aussi pourquoi le journal avait été rangé si haut : Jean-Marc indiquait sur la couverture la niche sèche où l'équipage conservait ses relevés pendant les excursions.
+
+La marée se referme plus tôt que prévu. Depuis son canot, Thierry aperçoit Judith et Paul coincés de l'autre côté d'un passage. Il peut filer vers la salle des cartes avant que l'accès disparaisse. Il renonce à son créneau, fait demi-tour et leur amène le canot : « Il y a vingt ans, je suis monté dans le canot sans me retourner. Pas cette fois. Montez. » Rouge et essoufflé : « Pfff… Je ramais déjà comme ça… au marathon de Brumecale. En 1987. » Il s'éponge le front. Judith, pince-sans-rire : « Ça fait du bien, tout ce sport, hein, Thierry ? » JC les attend sur le seuil ; ils ressortent ensemble.
+
+De retour à Brumecale, Judith remet le journal aux habitants et honore le testament : la part de Jean-Marc revient au village. Thierry garde sa moitié mais leur remet les négatifs complets et retire son projet d'accès exclusif. Ce geste ne rachète pas ses vingt ans de silence, mais le père et la fille recommencent à se parler. Thierry, ému, se laisse aller à un souvenir : « Tu te rappelles, tes sept ans ? Toi et ta sœur Violette, sur la plage de Compiègne… » Judith : « Violette ET Arthur. Et c'était à Amsterdam, l'an dernier. Toi, tu étais resté au bureau. » Thierry : « …Ah. Violette, c'est laquelle, déjà ? » Judith : « Celle qui gagne toujours. » FLASHBACK, Amsterdam, l'an dernier : sur un quai de canal devant un café brun, Violette boit, éternue (« Quelqu'un parle de moi. Sûrement Papa. »), Arthur : « Il parle de toi en m'appelant Violette. Il nous confond depuis trente ans. » Violette : « Il me confond avec un chauve à moustache ? Charmant. » Bagarre ; Violette fait passer Arthur par-dessus son épaule ; Judith compte « Un… deux… trois ! Violette gagne. Encore. » Arthur : « J'ai glissé. » Judith : « Tu glisses tous les ans, Arthur. » Violette : « Allez, on trinque ! » Retour sur le quai. Thierry : « …Ah. Oui. La bière. Je me souviens de la facture. » Philippe, entre deux gorgées : « Moi, de mon temps, je donnais le nom de mes filles à mes bateaux. Comme ça, je ne les oubliais pas. » Thierry : « …Je devrais peut-être les appeler. » Judith : « Pour une fois, oui. » JC donne à son tour les cartes et les relevés qu'il a copiés. Philippe : « Deux menteurs qui disent la vérité le même jour. Je vais vérifier la météo. »
+
+Plus tard, près des motos, Judith se tourne vers Paul :
+« Dimanche, on reprend les motos ? »
+« Une revanche ? »
+« Non. Un rendez-vous. »
+Il ouvre la bouche. Rien ne sort. Judith attend, juste pour le plaisir de le voir chercher ses mots. Il finit par dire oui.
+
+ÉPILOGUE — LA MÉDAILLE
+Écran 11 : l'étang du manoir, de nuit.
+
+Le joueur guide Judith sur la berge. The Rider a laissé un petit feu près du muret. Un homme en vieux manteau arrive à pied en sens inverse. Il se décale sur le sentier pour la laisser passer, puis dit, comme s'il la connaissait depuis toujours : « Belle nuit pour une balade, ma grande. »
+
+Judith fait deux pas de plus, reconnaît sa voix et se retourne. Il l'attend près du muret. À la lueur du feu, elle distingue la brume à travers son manteau. Jean-Marc s'assied. Judith s'assied à côté.
+
+« Tonton. J'ai passé vingt ans à me demander ce que tu étais vraiment parti chercher. Et maintenant que tu es là, j'ai oublié toutes mes questions. »
+« On peut rester assis un peu, alors. »
+
+Ils écoutent les grenouilles.
+
+« Pourquoi moi ? Pourquoi pas les autres ? »
+« Les autres voulaient savoir combien valait le manoir. Toi, tu voulais savoir comment marchait la moto. »
+« …La moins blonde de la famille. »
+« Je l'ai toujours dit avec beaucoup d'affection. Pour toi. »
+« Tu savais que tu risquais de ne pas revenir ? »
+« Pas dans le garage, quand je t'ai promis d'être là pour le dessert. Là, j'y croyais vraiment. »
+« Je t'en ai voulu de ne pas revenir, oncle Jean-Marc. »
+« Tu avais le droit. »
+Après un silence, Judith lui dit : « Ta moto démarre encore du premier coup. »
+Jean-Marc rit. « Pas avec moi. »
+
+Il se relève, reprend à pied la direction opposée et s'efface dans la brume. De l'autre côté de l'étang, la silhouette de JC soulève son chapeau, puis disparaît. Le joueur reprend la main pour les derniers pas. Sur une pierre plate, là où Jean-Marc s'était arrêté, Judith trouve une médaille ternie : « Course des falaises de Brumecale, 1987 — 2e ». Elle la serre dans sa main, sourit, et quitte l'étang.
+
+Une fois Judith partie, Thierry traverse l'écran en petite foulée, en survêtement et bandeau éponge, essoufflé : « Une… deux… Un jour, moi aussi… je regagnerai une médaille ! » Il disparaît de l'autre côté. Fondu au noir, puis générique.
+
+REPÈRES POUR L'ÉTUDE ET LA PRODUCTION
+
+• Chaîne principale : testament → passage du manoir → carte et clé → Brumecale → coffre et second testament → négatif et tirage complet → carte de la passe → salle des cartes → journal → épilogue.
+• Relation jouable : Judith répare Kassandra avec Paul, voit qu'il renonce à son contrat, choisit de lui demander de l'aide, puis l'invite. La défaite à la course ne bloque ni cet arc ni la fin de l'enquête.
+• À réutiliser : salon et bureau secret, énigmes de l'horloge et des symboles, objets et sons existants, sprites disponibles, moteur d'inventaire et de sauvegarde.
+• Décors et animations : tous réalisés (garage, belvédère, cabine, chambre noire, pont de nuit, quai au crépuscule, étang de nuit avec feu ; réparation à deux, épaules, longue-vue, marche et assise du fantôme).
+• Accessoires d'enquête à distinguer : tirage recadré et tirage complet, négatifs, carte côtière et carte complétée, notes quadrillées de Philippe, journal protégé par une toile huilée, liasse des copies de JC.
+• Premier test conseillé : faire jouer la chaîne photo → développement → carte → passe sans explication extérieure. Vérifier ensuite que les joueurs savent dire à quel moment Judith commence à faire confiance à Paul, et pourquoi.
+
+AJOUTS RÉALISÉS DANS LE JEU (19/12/2026)
+
+Acte 2
+• The Rider, sur une moto sportive vert fluo avec un grand sourire peint sur le carénage, donne le départ de la course avec un torchon à carreaux (« Le premier au port a gagné. Le second paie le thé. ») et offre un thermos de thé à Judith. Il repart dans le mauvais sens, puis double tout le monde à l'embranchement en sonnant sa clochette (« Le chemin du milieu, seulement si vous aimez les ronces ! »). Au port, il est déjà arrivé et boit son thé : « Vous avez pris la route touristique ? »
+• Belvédère : une mouette chipe le mégot ; Judith l'effraie avec l'imperméable. La longue-vue est grippée : Judith y verse le thé du thermos (« The Rider graisse sa théière à l'huile moteur. Donc le thé lubrifie. »). Dans la longue-vue : l'arche et l'entrée de la passe, la tour des Veuves, le clocher, et la silhouette de JC avec un trépied, qui disparaît aussitôt.
+
+Acte 4
+• Pont de nuit en mer, avec houle. Navigation : la tour devant le clocher pour entrer, puis le rocher blanc, puis la perche de fer.
+• Le journal s'affiche en gros plan avec le texte de Jean-Marc.
+• Après « …Oui. » de Paul : illustration du baiser au lever du soleil sur le quai, près des deux motos.
+
+Générique de fin
+• Sur une scène de théâtre, sous une poursuite, chaque personnage vient se présenter au centre puis prend sa place ; Judith et Paul restent près du centre.
+• Présentations : Judith (« Aventurière, motarde, et nièce préférée. Enfin, nièce la moins blonde. ») ; Paul (« Si un jour Judith me dit « je t'aime », j'ai déjà ma réponse : « Je sais. » »), puis, à sa place : « Je t'aime. » « Je sais. » « …Tu as répété cette réplique combien de fois devant ta glace ? » « Quarante-deux. » ; The Rider (« J'ai toujours de bons tuyaux. ») ; Arceus (« Notaire. J'adore sculpter les mots. ») ; Thierry (« Photographe, ancien marathonien, père de Judith… et peut-être de Violette. », avec un point de côté en arrivant au centre) ; le chef de chantier (« Je garde la passerelle. Et surtout le vernis. ») ; Capitaine Philippe ZEN (« Je ne vois pas le public, mais je le sens très beau. », puis une gorgée à sa flasque) ; JC (« On garde toujours un double, camarade. ») ; Jean-Marc, en fantôme, qui redevient normal une fois à sa place (« Jean-Marc. L'oncle. Deuxième en 1987, et fier de l'être. ») ; Pharaon, présenté par le narrateur.
+• Salut final sous le titre ; Jean-Marc conclut : « On peut aller manger, maintenant ? »
+
+Menu et confort
+• Menu principal : Jouer, Reprendre, Spectateur (tout le jeu, chaque acte, épilogue, générique), Rejouer un acte terminé. Retour au menu depuis le jeu (≡ ou Échap) et depuis le mode spectateur (✕).
+
+APPLIQUÉ DANS LE JEU (20/12/2026)
+• Thierry père de Judith (tutoiement, « Judith. » / « Papa. », argent de poche), arrivée en courant au village (Compiègne), pique de Judith au canot, gag de Violette avec ses réactions.
+• Philippe : gorgées de rhum, « Moi, de mon temps… ».
+• Paul : lanterne à l'entrée de la salle des cartes, réactions après la descente des épaules.
+• Plus de « troisième pierre » ; épilogue « La médaille » avec Thierry qui traverse en courant.
+• Générique : point de côté de Thierry, gorgée de Philippe, nouvelles présentations.
+
+AJOUTS DU 20/12/2026 (après-midi)
+• Odette de Bournazel, cantatrice. Son affiche est dans la chambre de Judith (« Papa l'adorait »).
+• Acte 2, belvédère : en regardant la mer, Judith se souvient d'un soir à l'Opéra de Brumecale, à huit ans, où Papa l'avait emmenée écouter Odette (souvenir illustré : salle d'opéra, Odette qui chante). « Papa a pleuré. Il a juré que c'était le rhume des foins. »
+• Acte 4, baiser au bout du port au coucher du soleil, une petite voiture bleue au premier plan. Paul : « J'ignore à qui appartient cette voiture... mais je rêve d'en avoir une comme ça. » « Avec des barres de toit, tu imagines ? On pourrait y mettre... » Judith : « Paul. Tais-toi et embrasse-moi. »
+• Générique (fait) : Arthur et Violette arrivent ensemble après Thierry (« Arthur. Ancien militaire, ceinture noire. » / « Violette. Ceinture noire aussi. Et lui, il est par terre. »), prise express, Thierry : « …Ah ! C'était donc elle, Violette. » ; au salut final, Philippe et Violette trinquent (« À la tienne, petite ! » / « Santé, capitaine ! »). Odette se présente (« On ne m'a donné aucune réplique… alors je chante ! »), contre-ut, révérence ; Judith : « Papa en pleure encore. » ; Thierry : « C'est le rhume des foins ! »
+
+
+AJOUTS DU 20/12/2026 (fin d'après-midi)
+• Kassandra (vert et crème) remplace l'ancienne moto rouge partout : garage (bâchée puis découverte), route, port, cul-de-sac.
+• La médaille de l'épilogue est la vraie médaille « Course des Falaises – Brumecale 1987 », 2e, en petit sur la pierre et en gros plan.
+• Philippe tient la barre de L'Alouette, regarde au loin vers la Ville des Trois Marées et juge le nœud de Judith.
