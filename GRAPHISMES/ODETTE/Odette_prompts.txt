@@ -1,0 +1,49 @@
+JUDITH ET LE TESTAMENT DES MARÉES — PROMPTS D'ODETTE DE BOURNAZEL (générique)
+Version du 20/12/2026 · prompts en anglais pour Gemini
+
+MODE D'EMPLOI
+1. Joins GRAPHISMES/ODETTE/fiche.jpg à chaque prompt.
+2. Colle le BLOC COMMUN au début de chaque prompt.
+3. Enregistre dans GRAPHISMES/ODETTE/ sous le nom indiqué.
+Le générique a besoin de : marche de profil (entrée sur scène), face (présentation), salut.
+
+TEXTE PRÉVU AU GÉNÉRIQUE (pas encore dans le jeu)
+- Elle arrive au centre en marchant, se tourne vers le public.
+- Odette : « Odette de Bournazel. Cantatrice. On ne m'a donné aucune réplique… alors je chante ! »
+- Contre-ut (planche « chanter » déjà faite, avec les notes) ; les autres personnages se bouchent les oreilles
+  ou applaudissent (on garde leurs poses actuelles).
+- Révérence, puis elle rejoint sa place. Judith, à côté : « Papa en pleure encore. »
+- Thierry : « C'est le rhume des foins ! »
+
+======================================================================
+BLOC COMMUN
+======================================================================
+Exact same character as the attached reference sheet: Odette de Bournazel, an elderly opera diva, plump, short curly silver-grey hair with a small white feather and jewel ornament, blue eyes, drop earrings, several pearl necklaces with a turquoise pendant, a turquoise brooch, long white satin gloves with pearl bracelets, a large cream fur stole on her shoulders, a long lilac and violet ball gown with gold embroidery and lace-trimmed ruffled tiers, cream heeled shoes.
+Style: detailed crisp pixel art, early 1990s point-and-click adventure game (Monkey Island 2 style), about 16 to 24 colors, dark outlines, warm light from the left, soft 2 to 3 tone shading, hard visible pixel edges.
+Background: uniform solid magenta #FF00FF. No floor shadow, no scenery, no text, no grid, no border, no blur, no watermark. Full body visible including shoes. Same character scale in every frame, feet on a common baseline, wide magenta gaps between frames. Wide landscape image (1536x1024 or wider).
+
+--- O1 · marche.png (6 images) ---
+[BLOC COMMUN]
+EXACTLY SIX walk cycle frames in ONE row, strict right-facing side profile. Grand, dignified, slightly swaying diva walk, chin up, small steps hidden by the long gown (only the shoe tips show alternately), one gloved hand holding the hem of the gown, the other resting on the fur stole. Seamless loop, head at nearly constant height.
+
+--- O2 · face.png (4 images) ---
+[BLOC COMMUN]
+FOUR front view poses in ONE row: 1 idle, hands clasped at her waist, gracious smile; 2 talking, mouth open, one gloved hand on her chest; 3 talking, one arm opened toward the audience; 4 delighted laugh, both hands near her cheeks.
+
+--- O3 · salut.png (4 images) ---
+[BLOC COMMUN]
+FOUR front view poses in ONE row: 1 deep theatrical curtsy, gown spread with both hands; 2 rising from the curtsy, head bowed; 3 blowing a kiss to the audience; 4 waving goodbye with a white handkerchief.
+
+--- O4 · marche-dos.png (6 images, optionnel) ---
+[BLOC COMMUN]
+EXACTLY SIX walk cycle frames in ONE row, strict BACK view walking away, face never visible, fur stole and the back of the gown with its ruffled tiers swaying gently. Seamless loop.
+
+======================================================================
+SI GEMINI DÉRIVE
+======================================================================
+- Keep Odette exactly as the reference sheet: same face, silver hair with feather, pearls, white gloves, fur stole, lilac and violet gown. Redo the sheet.
+- Keep the gown lilac and violet, not pink.
+- Replace the background with a uniform solid magenta #FF00FF, no gradient.
+- Align the feet of all frames on the same baseline, same size, evenly spaced.
+- I need exactly [N] frames in one row, no more, no less.
+- Stay in crisp pixel art with visible pixels, no blur, no smooth gradient.
