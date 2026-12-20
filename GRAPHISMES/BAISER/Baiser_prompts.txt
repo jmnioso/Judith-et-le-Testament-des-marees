@@ -1,0 +1,42 @@
+JUDITH ET LE TESTAMENT DES MARÉES — PROMPTS DE LA SCÈNE DU BAISER (acte 4, fin)
+Version du 20/12/2026 · prompts en anglais pour Gemini
+
+MODE D'EMPLOI
+1. Fais d'abord le décor (1), puis la planche des personnages (2).
+2. Pour la planche (2), joins les deux fiches : GRAPHISMES/JUDITH/fiche.jpg et GRAPHISMES/PAUL/fiche.jpg.
+3. Enregistre dans GRAPHISMES/DECORS/bout_du_port.png et GRAPHISMES/JUDITH/baiser_sprites.png.
+Les deux motos ne sont pas peintes dans le décor : je les place moi-même avec les sprites existants.
+
+======================================================================
+1 · DÉCOR « BOUT DU PORT » (bout_du_port.png)
+======================================================================
+Pixel art background for an early 1990s point-and-click adventure game (Monkey Island 2 style), detailed, about 32 colors, crisp visible pixels, no blur. Very wide format, exactly 20:9 (for example 1920x864).
+Scene: the far end of a small old fishing harbour quay in a remote English-French coastal village, at sunset. The viewer stands at the end of the stone pier, looking back toward the sea and the harbour.
+Foreground (bottom third, walkable): wide flat old cobblestone and stone-slab pier end, a few iron bollards with coiled ropes, a wooden crate, a lantern post on the right, the pier edge with a low stone border. Keep the central floor area clear and flat for the characters.
+Middle ground: on the right, the three-masted ship "L'Alouette" moored along the quay, freshly restored, sails furled, warm light on the hull. On the left, across the water, the stone village climbing the hill: slate roofs, chimneys, a church bell tower, small lit windows. Far away on a headland, a white lighthouse with a black band.
+Background: large orange and pink sunset sky with long clouds, the sun touching the sea horizon in the centre, golden reflections on calm water, a few seagulls.
+Warm golden light from the sun, long soft shadows toward the viewer. No characters, no motorcycles, no text, no border, no watermark.
+
+======================================================================
+2 · PERSONNAGES : JUDITH ET PAUL (baiser_sprites.png)
+======================================================================
+Exact same two characters as the attached reference sheets: Judith (long wavy golden blond hair, cream ruffled blouse with puffy sleeves, brown leather vest, two belts with a hip pouch, dark teal trousers, tall brown cuffed boots) and Paul (very tall, a head taller than Judith, brown fedora, open brown leather jacket, red Hawaiian shirt with yellow flowers, satchel across the chest, holster, coiled whip, khaki trousers, brown boots).
+Style: detailed crisp pixel art, early 1990s point-and-click adventure game (Monkey Island 2 style), about 16 to 24 colors, dark outlines, warm orange sunset light coming from the RIGHT side (rim light on their right edges), soft 2 to 3 tone shading, hard visible pixel edges.
+Background: uniform solid magenta #FF00FF. No floor shadow, no scenery, no text, no grid, no border, no blur.
+Side view: Judith on the LEFT facing right, Paul on the RIGHT facing left. Full bodies visible, hats and boots included. Same scale in every frame, feet on a common baseline, wide magenta gaps between frames.
+EXACTLY FOUR frames in ONE row, each frame showing the couple together:
+1 standing face to face, a little apart, looking at each other, shy smiles, Paul holding his hat brim;
+2 closer, Paul taking off his fedora and holding it at his side, Judith's hands on his chest;
+3 the kiss: Judith on tiptoe, Paul leaning down, his free arm around her waist, fedora held behind her back;
+4 after the kiss: forehead to forehead, both smiling, eyes closed, Paul's fedora back in his hand.
+Wide landscape image (1536x1024 or wider).
+
+======================================================================
+SI GEMINI DÉRIVE
+======================================================================
+- Keep both characters exactly as their reference sheets: same faces, hair, clothes and colors. Redo the sheet.
+- Paul must stay clearly taller than Judith, a head taller.
+- Replace the background with a uniform solid magenta #FF00FF, no gradient, no floor.
+- I need exactly four frames in one row, same scale, feet on the same baseline.
+- Stay in crisp pixel art with visible pixels, no blur, no painterly style.
+- (Décor) Keep the floor in the bottom third flat and empty: no character, no motorcycle, no text.
